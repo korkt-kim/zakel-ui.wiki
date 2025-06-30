@@ -13,6 +13,6 @@ Design System Based On KumaUI
 # Inspirations
 
 - [Kuma UI](https://www.kuma-ui.com/):
-- Ant Design: 
+- [Ant Design](https://ant.design/): 
 
 
