@@ -12,7 +12,7 @@ Design System Based On KumaUI
 
 # Inspirations
 
-- (Kuma UI)[https://www.kuma-ui.com/]:
+- [Kuma UI](https://www.kuma-ui.com/):
 - Ant Design: 
 
 
